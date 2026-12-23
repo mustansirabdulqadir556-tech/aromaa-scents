@@ -1,41 +1,47 @@
+
 {
   "products": [
     {
       "id": 1,
       "name": "Royal Oud",
       "category": "Men",
-      "price": 4500
+      "price": 4500,
+      "image": "images/royal-oud.jpg"
     },
     {
       "id": 2,
       "name": "Rose Elegance",
       "category": "Women",
-      "price": 3800
+      "price": 3800,
+      "image": "images/rose-elegance.jpg"
     },
     {
       "id": 3,
       "name": "Ocean Breeze",
       "category": "Unisex",
-      "price": 3200
+      "price": 3200,
+      "image": "images/ocean-breeze.jpg"
     },
     {
       "id": 4,
       "name": "Midnight Musk",
       "category": "Men",
-      "price": 5000
+      "price": 5000,
+      "image": "images/midnight-musk.jpg"
     },
     {
       "id": 5,
       "name": "Vanilla Dream",
       "category": "Women",
-      "price": 3500
+      "price": 3500,
+      "image": "images/vanilla-dream.jpg"
     },
-
     {
       "id": 6,
-      "name": "blue sea Dream",
+      "name": "Blue Sea Dream",
       "category": "Women",
-      "price": 5500
+      "price": 5500,
+      "image": "images/blue-sea-dream.jpg"
     }
   ]
 }
