@@ -1,0 +1,41 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Royal Oud",
+      "category": "Men",
+      "price": 4500
+    },
+    {
+      "id": 2,
+      "name": "Rose Elegance",
+      "category": "Women",
+      "price": 3800
+    },
+    {
+      "id": 3,
+      "name": "Ocean Breeze",
+      "category": "Unisex",
+      "price": 3200
+    },
+    {
+      "id": 4,
+      "name": "Midnight Musk",
+      "category": "Men",
+      "price": 5000
+    },
+    {
+      "id": 5,
+      "name": "Vanilla Dream",
+      "category": "Women",
+      "price": 3500
+    },
+
+    {
+      "id": 6,
+      "name": "blue sea Dream",
+      "category": "Women",
+      "price": 5500
+    }
+  ]
+}
